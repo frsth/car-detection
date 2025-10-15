@@ -1,0 +1,11 @@
+# Core dependencies
+numpy<2
+pandas
+matplotlib
+apscheduler
+opencv-python
+torch
+ultralytics
+
+# Optional - only if you use Streamlit for dashboard
+streamlit

@@ -1,0 +1,9 @@
+[
+  {
+    "camera_id": "cam_001",
+    "name": "Aut. 40 at Côte-de-Liesse interchange",
+    "roi_polygon": [[100, 120], [300, 120], [350, 400], [80, 400]],
+    "url": "https://www.quebec511.info/Images/Cameras/Montreal/cam/0400654.jpg",
+    "active": true
+  }
+]

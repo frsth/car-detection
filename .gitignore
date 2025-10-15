@@ -1,0 +1,25 @@
+# Python
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+*.ipynb_checkpoints
+
+# Data
+*.csv
+*.xlsx
+*.parquet
+
+# Models
+*.pkl
+*.joblib
+*.h5
+
+# Logs
+mlruns/
+*.log
+
+# Environment files
+.env
+venv/
+.venv/
